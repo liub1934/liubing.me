@@ -60,10 +60,10 @@ containerClass: nav-container
   desc: Notion旗下的AI笔记和内容创作助手。
   link: https://notion.so/
 
-- icon: 'https://favicon.liubing.me/stablediffusionweb.com.png'
-  name: Stable Diffusion Online
-  desc: 免登录即可使用的免费强大在线Stable Diffusion。
-  link: https://stablediffusionweb.com/
+- icon: 'https://favicon.liubing.me/yeri.ai.png'
+  name: Yeri AI
+  desc: 一个 AI 生成全能平台，支持文生图、图生图、文生视频、图生视频、照片特效、模板和创意编辑工具。
+  link: https://yeri.ai/zh-cn
 
 - icon: 'https://favicon.liubing.me/kimi.moonshot.cn.png'
   name: Kimi.ai
