@@ -199,6 +199,11 @@ containerClass: nav-container
   name: Pika
   desc: 免费AI创意视频生成工具。
   link: https://pika.art/
+
+- icon: 'https://favicon.liubing.me/vlogme.ai.png'
+  name: VlogMe
+  desc: 利用人工智能将图像转换为视频。
+  link: https://vlogme.ai/make/image-to-video
 ```
 
 :::
